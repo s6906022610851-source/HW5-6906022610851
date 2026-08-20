@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    width: 100%;
+
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 3fr 1.2fr;
+    grid-template-areas:
+        "header header"
+        "navbar navbar"
+        "content sidebar"
+        "footer footer";
+    gap: 15px;
+    width: 100%;
+}   
+
+.header-area {
+    grid-area: header;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.header-area img {
+    max-width: 101%;
+    height: auto;
+    display: block;
+    max-height: 120%;
+}
+
+.navbar {
+    grid-area: navbar;
+    padding: 12px 20px;
+    display: flex;
+    background-color: rgb(90, 189, 247);
+    border-radius: 10px;
+    align-items: center;
+}
+
+.navbar a {
+    color: black;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.navbar a:hover {
+    background-color: rgb(143, 141, 141);
+    color: black;
+}
+
+.content-area {
+    grid-area: content;
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 15px;
+    overflow: hidden;
+}
+
+.card1, .card2 {
+    background-color: rgb(90, 189, 247);
+    padding: 20px;
+}
+
+.card1 img {
+    width: 100%;
+    height: auto;
+    max-width: 55%;
+    display: block;
+}
+
+.card2 img {
+    width: 100%;
+    height: auto;
+    max-width: 55%;
+    display: block;
+}
+
+.card1 h2, .card2 h2 {
+    color: black;
+    margin-bottom: 8px;
+}
+
+.card1 p, .card2 p {
+    margin-bottom: 15px;
+    color: black;
+}
+
+.sidebar-area {
+    grid-area: sidebar;
+    background-color: rgb(90, 189, 247);
+    padding: 20px;
+}
+
+.sidebar-area h2 {
+    font-weight: bold;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    color: black;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    margin-top: 10px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.checkbox {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 4px;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: rgb(0, 0, 182);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.form-footer {
+    margin-top: 15px;
+    color: rgb(124, 124, 124);
+}
+
+.footer-area {
+    grid-area: footer;
+    background-color: #ffffff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.footer-area img {
+    max-width: 101%;
+    display: block;
+    max-height: 120%;
+    height: auto;
+}
+
